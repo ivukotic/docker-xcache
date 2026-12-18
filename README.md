@@ -11,4 +11,4 @@ This repository contains the following Docker image sources:
 - [Stash Cache](stash-cache/)
 - [Stash Origin](stash-origin/)
 
-current version: 5.7.1
+current version: 6.1.1
