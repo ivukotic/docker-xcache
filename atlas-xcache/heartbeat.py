@@ -8,12 +8,12 @@ rcfg = open("/opt/rucio/etc/rucio.cfg", "r")
 lines = rcfg.readlines()
 for line in lines:
     if line.startswith('rucio_host'):
-        rucio_host = line[line.index('https'):]
+        rucio_host = line[line.index('https'):].strip().rstrip('/')
     # if line.startswith('auth_host'):
         # auth_host = line[line.index('https'):]
 
 tokenfile = open("/opt/rucio/etc/token", "r")
-token = tokenfile.readline()
+token = tokenfile.readline().strip()
 headers = {'X-Rucio-Auth-Token': token}
 
 data = sys.argv[1:]
